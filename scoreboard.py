@@ -3,6 +3,8 @@
         self.players = {}
 
     def add_points(self, name, points):
+        if points < 0:
+            points = 0
         current = self.players.get(name, 0)
         self.players[name] = current + points
 
